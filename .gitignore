@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Environment variables (CRITICAL!)
+.env
+backend/.env
+frontend/.env
+
+# Database
+*.db
+*.sqlite
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# FAISS indices
+*.faiss
+*.index
+faiss_indexes/
+
+# Cloned repos
+repositories/
+backend/repositories/
+cloned_repos/
+backend/cloned_repos/
+
+# Test files
+test_rag.py
+test_full_rag.py
+quick_test.py
+
+# Build
+frontend/dist/
