@@ -258,22 +258,6 @@ codechat/
 
 ---
 
-## Documentation
-
-- **VIVA_EXPLANATION.md**: Comprehensive guide for viva with Q&A
-- **PROGRESS_SUMMARY.md**: What we've built and key concepts
-- **BACKEND_SUMMARY.md**: Module-by-module breakdown
-- **implementation_plan.md**: Full technical specification
-
 ---
 
-## Contact & Support
 
-This is a university mini project with extensive documentation for viva voce examination. All code is heavily commented to explain concepts clearly.
-
-**Key Features for Viva**:
-- ✅ Detailed inline comments
-- ✅ Explanation of every technology choice
-- ✅ Common viva questions answered
-- ✅ Architecture diagrams
-- ✅ Example flows and use cases
